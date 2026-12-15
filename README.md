@@ -52,7 +52,7 @@ cart. Logged-in customers keep the stock webshop flow untouched.
 
 ```bash
 cd /home/frappe/frappe-bench
-bench get-app https://github.com/GliaX/glia-guest-checkout
+bench get-app https://github.com/GliaX/erpnext-glia-guest-checkout
 bench --site your.site install-app glia_guest_checkout
 bench --site your.site migrate
 ```
@@ -72,7 +72,7 @@ Requirements:
 For a container image, add the app in the ERPNext Dockerfile before `bench build`:
 
 ```dockerfile
-ARG GUEST_CHECKOUT_REPO=https://github.com/GliaX/glia-guest-checkout
+ARG GUEST_CHECKOUT_REPO=https://github.com/GliaX/erpnext-glia-guest-checkout
 ARG GUEST_CHECKOUT_BRANCH=main
 RUN bench get-app "${GUEST_CHECKOUT_REPO}" --branch "${GUEST_CHECKOUT_BRANCH}"
 # add "glia_guest_checkout" to the apps.txt + assets symlink loops, then:
